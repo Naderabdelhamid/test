@@ -1,0 +1,256 @@
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  /* text-transform: capitalize; */
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Open Sans", sans-serif;
+  background-color: white;
+}
+
+.navbar {
+  background-color: rgba(0, 0, 0, 0.5) !important;
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  z-index: 999;
+}
+.home {
+  background-image: url(/imges/hero-bg.jpg);
+  background-size: cover;
+  height: 100vh;
+  background-attachment: fixed;
+}
+
+.home .layer {
+  background-color: rgba(0, 0, 0, 0.5);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 6;
+}
+.home .layer .layer-content {
+  color: white;
+}
+.layer h1 {
+  font-size: 72px;
+  font-weight: 600;
+  line-height: 86px;
+}
+.layer .typingClass::after {
+  content: "";
+  animation-name: typingskill;
+  animation-duration: 7s;
+  animation-iteration-count: infinite;
+}
+@keyframes typingskill {
+  0% {
+    content: "|";
+  }
+  2% {
+    content: "D|";
+  }
+  4% {
+    content: "De|";
+  }
+  6% {
+    content: "Dev|";
+  }
+  8% {
+    content: "Deve|";
+  }
+  10% {
+    content: "Devel|";
+  }
+  12% {
+    content: "Develo|";
+  }
+  14% {
+    content: "Develop|";
+  }
+  16% {
+    content: "Develope|";
+  }
+  18% {
+    content: "Developer|";
+  }
+  30% {
+    content: "Develope|";
+  }
+  32% {
+    content: "Develop|";
+  }
+  30% {
+    content: "Develo|";
+  }
+  34% {
+    content: "Devel|";
+  }
+  36% {
+    content: "Deve|";
+  }
+  38% {
+    content: "Dev|";
+  }
+  40% {
+    content: "De|";
+  }
+  42% {
+    content: "D|";
+  }
+  44% {
+    content: "|";
+  }
+  46% {
+    content: "D|";
+  }
+  48% {
+    content: "De|";
+  }
+  50% {
+    content: "Des|";
+  }
+  52% {
+    content: "Desi|";
+  }
+  54% {
+    content: "Desig|";
+  }
+  56% {
+    content: "Design|";
+  }
+  58% {
+    content: "Designe|";
+  }
+  60% {
+    content: "Designer|";
+  }
+  64% {
+    content: "Designe|";
+  }
+  66% {
+    content: "Design|";
+  }
+  70% {
+    content: "Desig|";
+  }
+  72% {
+    content: "Desi|";
+  }
+  74% {
+    content: "Desi|";
+  }
+  76% {
+    content: "Des|";
+  }
+  78% {
+    content: "De|";
+  }
+  80% {
+    content: "D|";
+  }
+  82% {
+    content: "|";
+  }
+  100% {
+    content: "";
+  }
+}
+.layer .typingClass::after,
+.layer .typingClass span {
+  font-weight: 600;
+  font-size: 40px;
+}
+/* about  */
+#about {
+  background-color: #f5f5f5;
+}
+.skil-item p {
+  margin: 0;
+  padding: 0;
+}
+.lead {
+  font-weight: 300;
+  font-size: 22px;
+}
+h2::after {
+  content: "";
+  background-color: #0078ff;
+  position: absolute;
+  width: 100px;
+  height: 3px;
+  left: 0;
+  bottom: 0px;
+}
+/*  */
+#services {
+  background-color: #f5f5f5;
+}
+.title-a {
+  text-decoration: none;
+  font-size: 3rem;
+  font-weight: bold;
+}
+.info-services p::after {
+  content: "";
+  background-color: #0078ff;
+  position: absolute;
+  width: 40px;
+  height: 5px;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.info-services {
+  margin-bottom: 4rem;
+}
+
+.services .box {
+  background-color: #fff;
+  padding: 2.5rem 1.3rem;
+  border-radius: 1rem;
+  margin-bottom: 3rem;
+  transition: all 0.5s ease-in-out;
+  box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+}
+/* .services .box:hover {
+  background-color: #0078ff;
+  color: #fff;
+} */
+.services .box .icon {
+  margin-bottom: 1.5rem;
+  color: #1e1e1e;
+}
+.services .box .ico-circle {
+  transition: all 0.5s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  font-size: 3rem;
+  box-shadow: 0 0 0 10px #0078ff;
+  margin-bottom: 20px;
+}
+.services .box:hover .ico-circle {
+  background-color: #0078ff;
+  color: #ffffff;
+  box-shadow: 0 0 0 10px #cde1f8;
+}
+
+.services .box .info h2 {
+  font-size: 22px;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  line-height: 27px;
+}
+
+/*  */
